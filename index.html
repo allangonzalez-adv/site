@@ -90,9 +90,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 <style>
 .hero{background:var(--grafite);color:var(--branco);position:relative;overflow:hidden;padding-block:calc(150px + env(safe-area-inset-top,0px)) 90px}
-.hero .lines{position:absolute;inset:0;display:grid;grid-template-columns:repeat(6,1fr);pointer-events:none;max-width:var(--wrap);margin:0 auto;padding-inline:20px}
-.hero .lines i{border-left:1px solid rgba(255,255,255,.07);transform-origin:top;animation:draw 1.8s var(--ease) both}
-.hero .lines i:nth-child(2){animation-delay:.1s}.hero .lines i:nth-child(3){animation-delay:.2s}.hero .lines i:nth-child(4){animation-delay:.3s}.hero .lines i:nth-child(5){animation-delay:.4s}.hero .lines i:nth-child(6){animation-delay:.5s;border-right:1px solid rgba(255,255,255,.07)}
 @keyframes draw{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 @keyframes up{from{opacity:0;transform:translateY(105%)}to{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
@@ -126,7 +123,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 </style>
 <main id="inicio">
 <section class="hero dk">
-  <div class="lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="wrap g">
     <div>
       <div class="sig" aria-hidden="true">
