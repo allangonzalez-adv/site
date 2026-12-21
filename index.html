@@ -52,8 +52,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .top.solid{background:rgba(255,255,255,.94);backdrop-filter:blur(10px);color:var(--preto);box-shadow:0 1px 0 var(--cD)}
 .top.solid .wrap{padding-block:12px}
 .mk{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--brand)}
-.mk .sg{display:grid;grid-template-columns:auto auto;column-gap:.2em;font-size:20px;line-height:1.02;padding-right:12px;border-right:1px solid currentColor}
-.mk .nm{display:grid;gap:3px;font-size:13.5px;letter-spacing:.1em}
+.mk .sg{display:flex;align-items:center;font-size:20px;letter-spacing:.24em;margin-right:-.24em;line-height:1;padding-left:12px;border-left:1px solid currentColor;align-self:stretch}
+.mk .nm{display:grid;gap:3px;font-size:13.5px;letter-spacing:.1em;text-align:right}
 .mk small{font-size:10.5px;letter-spacing:.16em;opacity:.65}
 .menu{display:flex;gap:30px;font:400 12px var(--brand);letter-spacing:.2em;text-transform:uppercase}
 .menu a{text-decoration:none;position:relative;padding-block:6px;opacity:.8;transition:opacity .3s}
@@ -78,8 +78,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 <header class="top dk" id="top">
   <div class="wrap">
     <a class="mk" href="#inicio" aria-label="Início">
-      <span class="sg" aria-hidden="true"><span>A</span><span>M</span><span>R</span><span>G</span></span>
       <span class="nm"><b style="font-weight:400"><span class="f">ALLAN MATHEUS RIBEIRO GONZALEZ</span><span class="s">ALLAN M. R. GONZALEZ</span></b><small>ADVOGADO · OAB/SP 509.620</small></span>
+      <span class="sg" aria-hidden="true">AMRG</span>
     </a>
     <nav class="menu" aria-label="Seções">
       <a href="#sobre">O escritório</a><a href="#areas">Áreas</a><a href="#teses">Teses</a><a href="#atendimento">Atendimento</a><a href="#contato">Contato</a>
@@ -95,14 +95,14 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 @keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 .hero .g{position:relative;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(40px,7vw,100px);align-items:end}
 .sig{display:flex;align-items:stretch;gap:22px;font-family:var(--brand);margin-bottom:56px}
-.sig .sg{display:grid;grid-template-columns:auto auto;column-gap:.18em;font-size:clamp(44px,6vw,64px);line-height:1}
+.sig .sg{display:flex;align-items:center;gap:.22em;font-size:clamp(30px,3.9vw,46px);line-height:1}
 .sig .sg span{display:block;clip-path:inset(-20% -40% 0 -40%)}.sig .sg span b{display:block;font-weight:400;animation:up 1s var(--ease) both}
 .sig .sg span:nth-child(2) b{animation-delay:.12s}.sig .sg span:nth-child(3) b{animation-delay:.24s}.sig .sg span:nth-child(4) b{animation-delay:.36s}
 .sig .rg{width:1px;background:var(--branco);transform-origin:top;animation:draw 1.1s .45s var(--ease) both}
-.sig .nm{display:flex;flex-direction:column;justify-content:space-between;letter-spacing:.14em}
+.sig .nm{display:flex;flex-direction:column;justify-content:center;gap:8px;text-align:right;align-items:flex-end;letter-spacing:.14em}
 .sig .nm span{animation:fade 1s var(--ease) both}
-.sig .nm span:first-child{font-size:clamp(15px,1.9vw,21px);animation-delay:.6s}
-.sig .nm span:nth-child(2){font-size:12.5px;opacity:.7;animation-delay:.72s}
+.sig .nm span:first-child{font-size:clamp(13px,1.45vw,17px);white-space:nowrap;animation-delay:.6s}
+.sig .nm span:nth-child(2){font-size:12.5px;opacity:.7;letter-spacing:.24em;animation-delay:.72s}
 .sig .nm span:nth-child(3){font-size:12.5px;opacity:.7;animation-delay:.84s}
 .hero h1{font:300 clamp(42px,6.6vw,84px)/1.02 var(--serif);letter-spacing:-.02em}
 .hero h1 .ln{display:block;clip-path:inset(-20% -10% 0 -10%);padding-bottom:.08em}.hero h1 .ln>span{display:block;animation:up 1.2s var(--ease) both}
@@ -126,9 +126,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
   <div class="wrap g">
     <div>
       <div class="sig" aria-hidden="true">
-        <div class="sg"><span><b>A</b></span><span><b>M</b></span><span><b>R</b></span><span><b>G</b></span></div>
+        <div class="nm"><span>ALLAN MATHEUS RIBEIRO GONZALEZ</span><span>ADVOGADO · OAB/SP 509.620</span></div>
         <div class="rg"></div>
-        <div class="nm"><span>ALLAN MATHEUS RIBEIRO GONZALEZ</span><span>ADVOGADO</span><span>OAB/SP 509.620</span></div>
+        <div class="sg"><span><b>A</b></span><span><b>M</b></span><span><b>R</b></span><span><b>G</b></span></div>
       </div>
       <h1><span class="ln"><span>Advocacia com método,</span></span><span class="ln"><span><em>prevenção</em> e</span></span><span class="ln"><span>acompanhamento próximo.</span></span></h1>
       <p class="lead">Atuação em direito civil e contratos, trabalhista, empresarial e tributário, para pessoas e empresas do Vale do Paraíba. Atendimento presencial em Guaratinguetá e on-line.</p>
